@@ -8,22 +8,22 @@ because the researcher saw the data before choosing the strategy. Nothing here
 did. Whatever this table eventually says is simply what happened.
 
 - **Started:** 2026-07-24
-- **Last updated:** 2026-12-22
+- **Last updated:** 2026-12-23
 - **Universe:** BTC-USD, EFA, GLD, IWM, QQQ, SPY, TLT, USO
 - **Signals:** 9 pre-registered
-- **Records:** 648 (360 predictions)
+- **Records:** 711 (360 predictions)
 - **Hash chain:** intact — no record has been edited or removed
 
 ## Overall
 
 | Measure                        | Value                     |
 |--------------------------------|---------------------------|
-| Settled predictions            | 288                       |
-| Effective (independent) sample | 4  (overlap factor 72.0x) |
-| Still open                     | 72                        |
-| Hit rate                       | 38.5%                     |
-| 95% interval                   | 9.6% to 78.7%             |
-| Mean return per prediction     | -0.674%                   |
+| Settled predictions            | 351                       |
+| Effective (independent) sample | 5  (overlap factor 70.2x) |
+| Still open                     | 9                         |
+| Hit rate                       | 39.0%                     |
+| 95% interval                   | 11.3% to 76.3%            |
+| Mean return per prediction     | -0.520%                   |
 | Beats a coin flip at 95%?      | not established           |
 
 The hit rate uses every settled prediction; the interval uses the
@@ -35,15 +35,15 @@ how a forward record talks itself into significance it has not earned.
 
 | Signal              | Settled | Independent | Hit rate | 95% interval | Mean   |
 |---------------------|---------|-------------|----------|--------------|--------|
-| momentum_21d        | 32      | 4           | 69%      | 26%-93%      | +1.91% |
-| ma_cross_20_50      | 32      | 4           | 50%      | 15%-85%      | -1.07% |
-| momentum_126d       | 32      | 4           | 50%      | 15%-85%      | -1.80% |
-| ma_cross_50_200     | 32      | 4           | 47%      | 13%-83%      | -2.25% |
-| momentum_252d       | 32      | 4           | 44%      | 12%-82%      | -1.87% |
-| vol_scaled_momentum | 32      | 4           | 44%      | 12%-82%      | -1.87% |
-| mean_reversion_21d  | 32      | 4           | 19%      | 3%-65%       | +0.79% |
-| breakout_63d        | 32      | 4           | 12%      | 1%-60%       | -0.52% |
-| mean_reversion_5d   | 32      | 4           | 12%      | 1%-60%       | +0.61% |
+| momentum_21d        | 39      | 5           | 62%      | 24%-89%      | +1.29% |
+| ma_cross_50_200     | 39      | 5           | 51%      | 18%-84%      | -1.57% |
+| momentum_252d       | 39      | 5           | 51%      | 18%-84%      | -1.23% |
+| vol_scaled_momentum | 39      | 5           | 51%      | 18%-84%      | -1.23% |
+| momentum_126d       | 39      | 5           | 49%      | 16%-82%      | -1.65% |
+| ma_cross_20_50      | 39      | 5           | 46%      | 15%-81%      | -1.16% |
+| mean_reversion_21d  | 39      | 5           | 15%      | 2%-59%       | +0.65% |
+| mean_reversion_5d   | 39      | 5           | 15%      | 2%-59%       | +0.64% |
+| breakout_63d        | 39      | 5           | 10%      | 1%-54%       | -0.43% |
 
 With 8 directionally distinct signals tracked, the best-looking one
 is expected to look good by chance. A single-signal claim needs p < 0.0063
