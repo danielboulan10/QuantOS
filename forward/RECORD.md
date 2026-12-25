@@ -8,10 +8,10 @@ because the researcher saw the data before choosing the strategy. Nothing here
 did. Whatever this table eventually says is simply what happened.
 
 - **Started:** 2026-07-24
-- **Last updated:** 2026-12-24
+- **Last updated:** 2026-12-25
 - **Universe:** BTC-USD, EFA, GLD, IWM, QQQ, SPY, TLT, USO
 - **Signals:** 9 pre-registered
-- **Records:** 711 (360 predictions)
+- **Records:** 774 (423 predictions)
 - **Hash chain:** intact — no record has been edited or removed
 
 ## Overall
@@ -20,7 +20,7 @@ did. Whatever this table eventually says is simply what happened.
 |--------------------------------|---------------------------|
 | Settled predictions            | 351                       |
 | Effective (independent) sample | 5  (overlap factor 70.2x) |
-| Still open                     | 9                         |
+| Still open                     | 72                        |
 | Hit rate                       | 39.0%                     |
 | 95% interval                   | 11.3% to 76.3%            |
 | Mean return per prediction     | -0.520%                   |
